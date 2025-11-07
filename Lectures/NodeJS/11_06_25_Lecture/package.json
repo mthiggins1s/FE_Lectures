@@ -1,0 +1,15 @@
+{
+  "name": "11_06_25_lecture",
+  "version": "1.0.0",
+  "description": "These copy‑pasteable demos build up an HTTP server with Node’s core `http` module. You’ll practice routing, status codes, headers, JSON, redirects, basic body parsing, async handlers, streaming responses, and graceful shutdown.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
